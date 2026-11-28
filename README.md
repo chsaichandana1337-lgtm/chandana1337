@@ -1,1 +1,15 @@
-# chandana1337
+# 💫 About Me:
+# Hi there, I'm Sai Chandana! 👋<br><br>🎓 **B.Tech 2nd Year Student | Computer Science & Engineering (AI & ML)**<br><br>💻 Passionate about programming, problem-solving, and exploring new technologies.<br><br>🌱 Currently focusing on **Data Structures & Algorithms (DSA)** to strengthen my problem-solving and coding skills.<br><br>### 💻 Technical Skills<br><br>- **Programming Languages:** Python, Java<br>- **Database:** SQL<br>- **Web Technologies:** HTML, CSS<br>- **Other Skills:** Data Analysis<br><br>### 🚀 Currently Learning<br><br>- Data Structures & Algorithms (DSA)<br>- Problem Solving<br>- Improving Programming Fundamentals<br>- Writing clean and efficient code<br><br>### 🎯 My Goals<br><br>- Strengthen my DSA and problem-solving skills.<br>- Build practical projects.<br>- Participate in hackathons and coding competitions.<br>- Explore AI & ML technologies.<br>- Continuously learn and grow as a developer.<br><br>### 🛠️ Technologies & Tools<br><br>Python • Java • SQL • HTML • CSS • Git • GitHub<br><br>### 📌 A Little About Me<br><br>- 🎓 Currently pursuing my 2nd year of B.Tech.<br>- 💡 Interested in software development and data analysis.<br>- 📚 Learning something new every day.<br>- 🚀 Believe in learning by building and practicing.<br><br>⭐ *"Consistency is the key to becoming a better developer. One problem at a time!"*
+
+
+# 💻 Tech Stack:
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=chsaichandana1337-lgtm&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=chsaichandana1337-lgtm&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=chsaichandana1337-lgtm&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=chsaichandana1337-lgtm&icon=9&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
